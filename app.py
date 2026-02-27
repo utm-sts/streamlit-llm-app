@@ -52,7 +52,7 @@ def ask_llm(input_text: str, expert_type: str) -> str:
 # =========================
 # Streamlit UI
 # =========================
-st.title("LangChain × LLM Webアプリ")
+st.title("Streamlitを活用したWebアプリ")
 
 st.write("##### アプリ概要")
 st.write("入力フォームにテキストを入力し、専門家タイプを選択して送信すると、LLMから回答が表示されます。")
